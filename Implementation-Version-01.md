@@ -11,11 +11,8 @@ Keywords
 ------ 
 
 - ```Object ID``` : 
-
 - ```Class``` : 
-
 - ```Mid-point Coordinate``` : 
-
 - 
 
 
