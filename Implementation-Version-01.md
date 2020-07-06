@@ -5,12 +5,9 @@ Implementation Version #01
 Abstract
 ------
 Our goal is to implement Multiple-Object-Tracker Module. 
-
 For implementing Multiple-Object-Tracker, two main features should be considered.
-
-One is detecting Objects from input data such as pictures or videos, 
-
-and the other is tracking detected objects by using information of the detected objects.
+One is detecting Objects from input data such as pictures or videos, and the other is tracking detected objects by using information of the detected objects.
+Since building network model 
 
 (by adding Tracking-feature to built-in Object-Detection Module. )
 
