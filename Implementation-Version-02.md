@@ -51,15 +51,6 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 - 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Update Object Database.
 - 4. repeat i -> iii.
 
-ㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ
-
-
-
-- 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
-- 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
-- 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Copy this Output result of Detection to Previous Frame's Detection.
-- 4. repeat  i. -> iii. 
-
 Pseudo Code for Matching Object ID
 ----------------
 <img width="1280" alt="02-2" src="https://user-images.githubusercontent.com/65670424/86788447-24ecfc80-c0a1-11ea-9e7e-dc02c2612ddf.png">
