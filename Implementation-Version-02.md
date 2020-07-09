@@ -51,7 +51,7 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 ㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ
 
 
-- 2. 1. When Finding the minimum Score, We consider a Distance Threshold, so that we can Match Objects that are Located nearly enough. Distance Threshold is (0.5 * max(BBox_width, BBox_height))^2
+- 2. 1. When Finding the minimum Score, We consider a Distance Threshold, so that we can Match Objects that are Located nearly enough. Distance Threshold is 0.5 * max(BBox_width, BBox_height), Since the size of Boundary Box Varies
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
 - 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
 - 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Copy this Output result of Detection to Previous Frame's Detection.
