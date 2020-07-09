@@ -39,34 +39,44 @@ Built-in Detection Feature
 Algorithm
 ======
 
-[Simulation]
------------
-![Simulation version 02](https://user-images.githubusercontent.com/65670424/86986620-0edd5a00-c1cf-11ea-8e21-510b9d5af466.gif)
+Brief Explanation of Algorithm for Tracking Multiple Objects
+-------------
+- 1. Use Previous Frame's Detection Output as reference for Matching Object ID
+- 2. For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
+- 2. 1. When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
+- 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
+- 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
+- 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Copy this Output result of Detection to Previous Frame's Detection.
+- 4. repeat  i. -> iii. 
 
-[Distance threshold]
------------
-![Distance Threshold in matching Version 2](https://user-images.githubusercontent.com/65670424/86986638-1866c200-c1cf-11ea-8afc-51c6d0fc72a5.gif)
-
-[Rules of Matching Object ID]
-------------
-![Matching rules for version 02 ](https://user-images.githubusercontent.com/65670424/86986632-143aa480-c1cf-11ea-97ba-d54d8718df79.gif)
-
-[Pseudo Code of Matching Object ID]
+Pseudo Code for Matching Object ID
 ----------------
 <img width="1280" alt="02-2" src="https://user-images.githubusercontent.com/65670424/86788447-24ecfc80-c0a1-11ea-9e7e-dc02c2612ddf.png">
 
-[Simulation with Specific Positions and Status of Database]
-------------------------------------
+Distance threshold in Matching Object ID
+-----------
+![Distance Threshold in matching Version 2](https://user-images.githubusercontent.com/65670424/86986638-1866c200-c1cf-11ea-8afc-51c6d0fc72a5.gif)
 
+Matching Object ID
+------------
+![Matching rules for version 02 ](https://user-images.githubusercontent.com/65670424/86986632-143aa480-c1cf-11ea-97ba-d54d8718df79.gif)
+
+
+Tracking Simulation
+-----------
+![Simulation version 02](https://user-images.githubusercontent.com/65670424/86986620-0edd5a00-c1cf-11ea-8e21-510b9d5af466.gif)
+
+
+Simulation with Specific Positions and Status of Database
+------------------------------------
 - **Positions**
 ![Simulation with Positions version 02](https://user-images.githubusercontent.com/65670424/86986650-1ef53980-c1cf-11ea-9290-59e4ee2a9a30.gif)
 
 - **Status of Database**
 ![simulataion with database version 02](https://user-images.githubusercontent.com/65670424/86986658-2288c080-c1cf-11ea-8e79-c234ce3858ee.gif)
 
+Downside
+--------
 
-Data Structure
-============
-
-Modules 
+Result 
 =========
