@@ -88,10 +88,6 @@ gif Result
 
 ![GT+1번](https://user-images.githubusercontent.com/16132822/87047058-ec7e2780-c234-11ea-96e2-82bdf1bc248c.gif)
 
-**[Tracker Version 01 + Matched Objects among Ground Truth**
-
-![GT+1번(겹침)](https://user-images.githubusercontent.com/16132822/87050462-4123a180-c239-11ea-9393-9e7e74438590.gif)
-
 Accuracy
 ------
 **Detection Accuracy**
