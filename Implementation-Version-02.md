@@ -87,3 +87,17 @@ Downside
 
 Result 
 =========
+
+gif Result
+----
+**MOT17-03-DPM Ground Truth**
+![GT](https://user-images.githubusercontent.com/16132822/87034399-bdf75100-c222-11ea-9842-37280310f51a.gif)
+
+**Tracker implemented**
+
+Accuracy
+------
+**Detection Accuracy**
+
+**Tracking Accuracy**
+
