@@ -17,7 +17,7 @@ Keywords
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```.
 - ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
 - ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
-- ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating Desired Position.
+- ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
 - ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```last position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
 
 
