@@ -71,12 +71,13 @@ Tracking Simulation
 
 Simulation with Specific Positions and Status of Database
 ------------------------------------
-- **Positions**
+**Positions**
 ![Simulation with Positions version 02](https://user-images.githubusercontent.com/65670424/86986650-1ef53980-c1cf-11ea-9290-59e4ee2a9a30.gif)
 
-- **Status of Database**
+**Status of Object Database**
 ![simulataion with database version 02](https://user-images.githubusercontent.com/65670424/86986658-2288c080-c1cf-11ea-8e79-c234ce3858ee.gif)
-
+- Object Database is Pytorch Tensor
+ 
 Downside
 --------
 
