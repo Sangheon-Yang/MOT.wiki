@@ -6,20 +6,16 @@ Our goal is to implement Multiple-Object-Tracker.
 For implementing Multiple-Object-Tracker, two main features should be considered.
 One is detecting Objects from input data such as pictures or videos, and the other is tracking detected objects by using information of the detected objects.
 
-We have used built-in detection feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3)
+We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
+
+We have implemented very simple Object-Tracking Algorithm in this Update, that is, referencing only One Previous frame's detection, grant unique Object IDs to detected Objects and match Object IDs to newly detected object in Current Frame.
  
-Since building network model 
-
-(by adding Tracking-feature to built-in Object-Detection Module. )
-
-
-
 Keywords
 ======= 
 
-- ```Object ID``` : 
+- ```Object ID``` : Unique ID Granted to all detected objects. Unique Object ID is needed to Match those objects which are identical but in different locations by Frames. We can Track objects
 - ```Class``` : 
-- ```Mid-point Coordinate``` : 
+- ```Mid-point Representation``` : 
 
 Detection Tool
 ============
