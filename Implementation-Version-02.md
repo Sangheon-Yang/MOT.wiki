@@ -43,6 +43,11 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
 - 1. Use Object Database that contains Maximum 6 Previous Positions of all objects detected form first frame to Previous Frame as reference for Computing Score and Matching Object IDs. 
 - 2. For all Object detected in New frame(Current frame), find the appropriate Object in Object Database that has minimum Score. This is What we call "Matching".
+
+
+ㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ
+
+
 - 2. 1. When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
 - 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
