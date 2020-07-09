@@ -103,7 +103,7 @@ Downside
 Result 
 =========
 
-gif Result
+GIF Sample
 ----
 
 - data: MOT17-03-DPM 0000001.jpg ~ 000100.jpg
