@@ -19,7 +19,7 @@ Keywords
 - ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
 - ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
 - ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```last position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
-
+- ```Object database```: It contains information of all Detected Objects from First Frame to Last Frame(Previous Frame). It contains Maximum 6 Previous Positions of Objects in a sequence, recently detected frame number, estimated Direction Vector, and Object ID. We use this ```Object database``` for Computing ```Score```s.
 
 
 Built-in Detection Feature
@@ -41,8 +41,8 @@ Algorithm
 
 Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
-- 1. Use Maximum 6 Previous Frame's Detection Outputs as reference for Matching Object ID
-- 2. For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
+- 1. Use Object Database that contains Maximum 6 Previous Positions of all objects detected form first frame to Previous Frame as reference for Computing Score and Matching Object IDs. 
+- 2. For all Object detected in New frame(Current frame), find the appropriate Object in Object Database that has minimum Score. This is What we call "Matching".
 - 2. 1. When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
 - 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
