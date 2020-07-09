@@ -64,8 +64,6 @@ Tracking Simulation
 
 Downside  
 ---------
-- As we see the Simulation above Granting Object ID is not Since we only have reference of One Previous Frame, the Accurate of tracking is 
-
 - 1. If particular object exist but No Detection was made in Previous Frame, The Object ID changes even though it is same Object with some Object that is detected in few frames before. That is, they are considered as totally Different Objects. It has bad effects on Tracking Performance. This is What We call "Object-Missing".  
 
 - 2. Since it only Consider class and Distance between Previous and Current Location, Vulnerability that it may Miss-Match Object IDs exists and it has significantly bad effect on Accuracy of Tracking. This is What we call "Miss-Matching".
