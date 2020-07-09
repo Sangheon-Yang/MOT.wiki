@@ -25,7 +25,6 @@ Keywords
 
 Built-in Detection Feature
 ============
-
 [Network Model]
 - Network : ```yolov3.cfg```
 - Weights : ```yolov3.weights```
@@ -44,14 +43,15 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
 - 1. Use Object Database that contains Maximum 6 Previous Positions of all objects detected form first frame to Previous Frame as reference for Computing Score and Matching Object IDs. 
 - 2. For all Object detected in New frame(Current frame), find the appropriate Object in Object Database that has minimum Score, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
-
-
+- 2. 1. When Finding minimum Score, First of all, We consider Distance Threshold so that we can Match Objects that are Located nearly enough. Distance Threshold is ```0.5 * max(BBox_width, BBox_height)```. Since every Object has its own size of Boundary Box and an Object has different Boundary Box size Frame by Frame, Distance Threshold is not fixed value, but variable.
+- 2. 2. Among Those Objects(in Object Database) which are located inside of the Range Circle(Radius = Distance Threshold), We find the appropriate Object that has minimum Score. Score is 
+- 2. 3.    
 
 
 ㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ
 
 
-- 2. 1. When Finding the minimum Score, We consider a Distance Threshold, so that we can Match Objects that are Located nearly enough. Distance Threshold is 0.5 * max(BBox_width, BBox_height), Since the size of Boundary Box Varies
+
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
 - 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
 - 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Copy this Output result of Detection to Previous Frame's Detection.
