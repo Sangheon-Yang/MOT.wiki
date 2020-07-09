@@ -109,10 +109,3 @@ gif Result
 **Tracker Version 01 + Ground Truth**
 
 ![GT+1번](https://user-images.githubusercontent.com/16132822/87047058-ec7e2780-c234-11ea-96e2-82bdf1bc248c.gif)
-
-
-Accuracy
-------
-**Detection Accuracy**
-
-**Tracking Accuracy**
