@@ -66,7 +66,7 @@ Downside
 ---------
 - 1. If particular object exist but No Detection was made in Previous Frame, The Object ID changes even though it is same Object with some Object that is detected in few frames before. That is, they are considered as totally Different Objects. It has bad effects on Tracking Performance. This is What We call "Object-Missing".  
 
-- 2. Since it only Consider class and Distance between Previous and Current Location, Vulnerability that it may Miss-Match Object IDs exists and it has significantly bad effect on Accuracy of Tracking. This is What we call "Miss-Matching".
+- 2. Since it only Consider class and Distance between Previous and Current Location, Vulnerability that it may Miss-Match Object IDs exists and it has significantly bad effect on Accuracy of Tracking. This is What we call "Miss-Matching". Specially, When Two or More Objects are Overlapping in Path(ex: Cross Path 'X'), it tend to Miss-Match Object ID.  
 
 Result
 =======
@@ -83,5 +83,4 @@ Accuracy
 **Detection Accuracy**
 
 **Tracking Accuracy**
-
 
