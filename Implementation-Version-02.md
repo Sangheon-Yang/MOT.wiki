@@ -15,7 +15,7 @@ Keywords
 - ```Object ID``` : Unique Object ID Granted to all detected objects. Unique Object ID is needed to Match those objects which are identical but in different locations by Frames. We can Track objects by comparing Object ID. 
 - ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```.
-- ```Distance Threshold```: Range of searching objects that is 
+- ```Distance Threshold```: Range of searching objects 
 - ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
 - ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
 - ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
