@@ -80,7 +80,7 @@ Simulation with Specific Positions and Status of Database
 - Object Database is a form of Pytorch Tensor with dimension of (```n```+1, 19).
 - ```n``` is the number of objects that has been detected from the first Frame to Most Recent Frame.
 - In order to access by index(same with Object ID), We use (```n```+1, 19) dimension.
-- Database contains maximum 6 recent Positions in a sequence, the Direction vector, and Most Recently detected Frame number.
+- Database contains maximum 6 recent Positions in a sequence, the Direction vector, and the Most Recently detected Frame number.
  
 Downside
 --------
