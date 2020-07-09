@@ -15,11 +15,11 @@ Keywords
 - ```Object ID``` : Unique Object ID Granted to all detected objects. Unique Object ID is needed to Match those objects which are identical but in different locations by Frames. We can Track objects by comparing Object ID. 
 - ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```.
-- ```Distance Threshold```: Range of searching objects 
+- ```Distance Threshold```: Range of Euclidean Distance that limits distance between objects in Matching.
 - ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
 - ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
 - ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
-- ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```last position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
+- ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```Last Position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
 - ```Object database```: It contains information of all Detected Objects from First Frame to Last Frame(Previous Frame). It contains Maximum 6 Previous Positions of Objects in a sequence, recently detected frame number, estimated Direction Vector, and Object ID. We use this ```Object database``` for Computing ```Score```s.
 
 
@@ -44,6 +44,8 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
 - 1. Use Object Database that contains Maximum 6 Previous Positions of all objects detected form first frame to Previous Frame as reference for Computing Score and Matching Object IDs. 
 - 2. For all Object detected in New frame(Current frame), find the appropriate Object in Object Database that has minimum Score, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
+
+
 
 
 ㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ
