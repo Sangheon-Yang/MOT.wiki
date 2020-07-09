@@ -44,7 +44,8 @@ Brief Explanation of Algorithm for Tracking Multiple Objects
 - 1. Use Object Database that contains Maximum 6 Previous Positions of all objects detected form first frame to Previous Frame as reference for Computing Score and Matching Object IDs. 
 - 2. For all Object detected in New frame(Current frame), find the appropriate Object in Object Database that has minimum Score, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
 - 2. 1. When Finding minimum Score, First of all, We consider Distance Threshold so that we can Match Objects that are Located nearly enough. Distance Threshold is ```0.5 * max(BBox_width, BBox_height)```. Since every Object has its own size of Boundary Box and an Object has different Boundary Box size Frame by Frame, Distance Threshold is not fixed value, but variable.
-- 2. 2. Among Those Objects(in Object Database) which are located inside of the Range Circle(Radius = Distance Threshold), We find the appropriate Object that has minimum Score. Score is 
+- 2. 2. Among Those Objects(in Object Database) which are located inside of the Range Circle(Radius = Distance Threshold), We should find the appropriate Object that has minimum Score.
+- 2. 3. Score = 8 * (Distance between Currently detected Position and Last Position)^2 + 2 * (Distance between Currently detected Positions and Desired Position)^2  
 - 2. 3.    
 
 
