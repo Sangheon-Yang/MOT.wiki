@@ -37,5 +37,7 @@ Algorithm
 ------------------
 <img width="1280" alt="01-2" src="https://user-images.githubusercontent.com/65670424/86788287-f707b800-c0a0-11ea-8c19-31f62649d870.png">
 
-Modules
+
+Result
 =======
+
