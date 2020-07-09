@@ -39,7 +39,7 @@ Algorithm
 Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
 - (1). Use Previous Frame's Detection Output as reference for Matching Object ID
-- (2). For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
+- (2). For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
 - (2)-(1). When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
 - (2)-(2). When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
 - (2)-(3). If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
@@ -57,15 +57,18 @@ Matching Object ID
 ![MSV1](https://user-images.githubusercontent.com/65670424/86986609-09800f80-c1cf-11ea-8966-8e93445efc86.gif)
 
 
-Simulation of Tracking
+Tracking Simulation
 ------------
 ![Simulation Version 01](https://user-images.githubusercontent.com/65670424/86986601-0553f200-c1cf-11ea-9c56-d929b4046360.gif)
 
 
 Downside  
 ---------
-- As we see the Simulation gif above, Since we only have reference of One Previous Frame, the Accurate of tracking is 
+- As we see the Simulation above Granting Object ID is not Since we only have reference of One Previous Frame, the Accurate of tracking is 
 
+- 1. If particular object exist but No Detection was made in Previous Frame, The Object ID changes even though it is same Object with some Object that is detected in few frames before. That is, they are considered as totally Different Objects. It has bad effects on Tracking Performance. This is What We call "Object-Missing".  
+
+- 2. Since it only Consider class and Distance between Previous and Current Location, Vulnerability that it may Miss-Match Object IDs exists and it has significantly bad effect on Accuracy of Tracking. This is What we call "Miss-Matching".
 
 Result
 =======
