@@ -2,9 +2,39 @@
 
 Abstract
 =======
+Our goal is to implement Multiple-Object-Tracker. 
+For implementing Multiple-Object-Tracker, two main features should be considered.
+One is detecting Objects from input data such as pictures or videos, and the other is tracking detected objects by using information of the detected objects.
 
-Detection Tool
-=======
+We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
+
+We have improved Object-Tracking Algorithm in this Update. It was referencing only One Previous frame's detection and granted Object IDs and Matched object in the first Update, Now it is referencing maximum 6 previous Positions of an objects and estimate direction and desired Location using maximum 6 previous Positions.  
+
+Keywords
+========
+- ```Object ID``` : Unique Object ID Granted to all detected objects. Unique Object ID is needed to Match those objects which are identical but in different locations by Frames. We can Track objects by comparing Object ID. 
+- ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
+- ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```.
+- ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
+- ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
+- ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating Desired Position.
+- ```Score```: Standard of 
+-
+
+
+Built-in Detection Feature
+============
+
+[Network Model]
+- Network : ```yolov3.cfg```
+- Weights : ```yolov3.weights```
+- classes : ```coco.names``` (total 80 classes exist : 'person', 'bicycle', 'car', 'motorbike' ... etc)
+
+[Output of Network]
+- Pytorch Tensor with dimension of (```n```, 8)
+- ```n``` is the number of Detected Objects in current Frame
+- location info ```(x_left, y_top, x_right, _y_bottom)``` and Class info is included in Tensor(1, 8) per Object.
+
 
 Algorithm
 ======
