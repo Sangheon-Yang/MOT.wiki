@@ -47,7 +47,7 @@ Simple Algorithm for Tracking Multiple Objects:
 - (4). repeat (1)->(3) 
   
 
-Pseudo Code of Matching Object ID
+Pseudo Code for Matching Object ID
 ------------------
 <img width="1280" alt="01-2" src="https://user-images.githubusercontent.com/65670424/86788287-f707b800-c0a0-11ea-8c19-31f62649d870.png">
 
@@ -62,9 +62,9 @@ Simulation
 ![Simulation Version 01](https://user-images.githubusercontent.com/65670424/86986601-0553f200-c1cf-11ea-9c56-d929b4046360.gif)
 
 
-DownSide 
+Downside  
 ---------
-- As we see the Simulation gif above, Object ID is Valid only when it does not vanish among detecte 
+- As we see the Simulation gif above, Since we only have reference of One Previous Frame, the Accurate of tracking is 
 
 
 Result
