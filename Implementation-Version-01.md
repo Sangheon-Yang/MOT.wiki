@@ -38,7 +38,7 @@ Algorithm
 =========
 Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
-- 1. Use Previous Frame's Detection Output as reference for Matching Object ID
+- 1. Use Previous Frame's Detection Output as reference for Matching Object ID. 
 - 2. For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
 - 2. 1. When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
