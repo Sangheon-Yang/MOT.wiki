@@ -94,6 +94,7 @@ gif Result
 ![GT](https://user-images.githubusercontent.com/16132822/87034399-bdf75100-c222-11ea-9842-37280310f51a.gif)
 
 **Tracker implemented in Version 01**
+![1번](https://user-images.githubusercontent.com/16132822/87040808-3adaf880-c22c-11ea-89fa-640eb66e9e78.gif)
 
 **Tracker implemented in Version 02**
 
