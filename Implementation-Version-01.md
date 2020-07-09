@@ -23,6 +23,12 @@ Keywords
 Detection Tool
 ============
 
+- Network : ```yolov3.cfg```
+
+- Weights : ```yolov3.weights```
+
+- classes : ```coco.names``` (total 80 classes exist : 'person', 'bicycle', 'car', 'motorbike' ... etc)
+
 Darknet Yolov3 
 
 Algorithm
