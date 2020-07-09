@@ -82,12 +82,23 @@ Simulation with Specific Positions and Status of Database
 - In order to access by index(same with Object ID), We use (```n```+1, 19) dimension.
 - Database contains maximum 6 recent Positions in a sequence, the Direction vector, and the Most Recently detected Frame number.
  
+
+Improvement
+----------
+
+- 1. Since we consider not only One Previous Frame's detection but also maximum 5 more Frame's detection, We can prevent "Object-Missing" much better comparing to Version 01.
+
+- 2. Since we consider not only the Distance but also Direction, We can avoid "Miss-matching" much better than Version 01.
+
 Downside
 --------
 
-- 1. In case of "Object-Missing", It has been reduce
+- 1. In case of "Object-Missing", It is not perfectly avoidable.
 
-- 2. Though we consider not only the Distance but also Direction, We can not perfectly avoid "Miss-Matching". However, "Miss-Matching" rate has been decreased 
+- 2. Though we consider not only the Distance but also Direction, We can not perfectly avoid "Miss-Matching".
+
+- 3. Though some Objects detected in earlier Frames are no longer existing in the input data and no longer needed, Object Database contains all of the Objects detected from First Frame to Previous Frame(Last Frame), so that the Spatial Complexity has been increased.
+
 
 Result 
 =========
