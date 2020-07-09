@@ -1,4 +1,4 @@
-- Updated at july.2020.
+- Updated at July.2020.
 
 Abstract
 =======
