@@ -52,12 +52,12 @@ Pseudo Code for Matching Object ID
 <img width="1280" alt="01-2" src="https://user-images.githubusercontent.com/65670424/86788287-f707b800-c0a0-11ea-8c19-31f62649d870.png">
 
 
-Rules of Matching Object ID
+Matching Object ID
 ------------------
 ![MSV1](https://user-images.githubusercontent.com/65670424/86986609-09800f80-c1cf-11ea-8966-8e93445efc86.gif)
 
 
-Simulation
+Simulation of Tracking
 ------------
 ![Simulation Version 01](https://user-images.githubusercontent.com/65670424/86986601-0553f200-c1cf-11ea-9c56-d929b4046360.gif)
 
