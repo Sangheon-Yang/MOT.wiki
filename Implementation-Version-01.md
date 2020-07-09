@@ -37,9 +37,10 @@ Built-in Detection Feature
 Algorithm
 =========
 
-[Simulation]
+Simulation
 ------------
 ![Simulation Version 01](https://user-images.githubusercontent.com/65670424/86986601-0553f200-c1cf-11ea-9c56-d929b4046360.gif)
+
 
 [Rules of Matching Object ID]
 ------------------
