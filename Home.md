@@ -7,7 +7,7 @@
 - **pandas - 1.0.3**
 - **openCV 4.2.0**
 
-##Updated 
+## Update 
 
 - [Version_01_May.31.2020.]()
 - [Version_02_July.2020.]()
