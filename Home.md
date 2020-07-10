@@ -1,13 +1,13 @@
-## 환경설정
+## Environmental Setting
 
-**Anaconda 가상환경**
+- **Anaconda 가상환경**
+- **Python - 3.7.7**
+- **pip - 20.0.2**
+- **pytorch - 0.4.1**
+- **pandas - 1.0.3**
+- **openCV 4.2.0**
 
-**Python - 3.7.7**
+##Updated 
 
-**pip - 20.0.2**
-
-**pytorch - 0.4.1**
-
-**pandas - 1.0.3**
-
-**openCV 4.2.0**
+- [Version_01_May.31.2020.]()
+- [Version_02_July.2020.]()
