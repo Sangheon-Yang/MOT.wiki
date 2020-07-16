@@ -1,4 +1,4 @@
-- Updated at May.31.2020.
+- Updated at May.2020.
 
 Abstract
 =========
