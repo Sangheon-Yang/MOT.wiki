@@ -9,5 +9,5 @@
 
 # Updates 
 
-## [Version_01_May.31.2020.](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-01)
-## [Version_02_July.2020.](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-02)
+- [**Version_01**](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-01)
+- [**Version_02**](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-02)
