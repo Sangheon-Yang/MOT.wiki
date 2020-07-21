@@ -8,12 +8,20 @@ One is detecting Objects from input data such as pictures or videos, and the oth
 
 We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
 
-We have improved Object-Tracking Algorithm in this Update. It was referencing only One Previous frame's detection and granted Object IDs and Matched object in the first Update, Now it is referencing maximum 6 previous Positions of an objects and estimate direction and desired Location using maximum 6 previous Positions.  
+We have added evaluation feature in this Update. It Measures Detection Accuracy and Tracking Accuracy. Since we use the same built-in Detection Feature in version 01 and version 02, there are no difference in Detection Accuracy. However, for Tracking Accuracy, each version has it own Tracking Algorithm, so that their Tracking Accuracies are different from each other.  
 
 Keywords
 ========
 - ```Object ID``` : Unique Object ID Granted to all detected objects. Unique Object ID is needed to Match those objects which are identical but in different locations by Frames. We can Track objects by comparing Object ID. 
-- ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
+- ```GT``` : The Ground Truth of Multiple-Object-Tracking. When Measuring Accuracy, the result of tracker is compared with ```GT```.
+- ```GT Object ID``` : 
+- ```Tracker Output``` :
+- ```Tracker Object ID``` :
+- ```IoU``` :
+- ```Frame-by-Frame Accuracy``` :
+- ```Frames-Interval Accuracy``` :
+- ```Whole-Frames Accuracy``` : 
+
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```. We Calculate Distance between two Objects' MidPoints.
 - ```Distance Threshold```: Range of Euclidean Distance that limits distance between objects in Matching.
 - ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
@@ -21,8 +29,6 @@ Keywords
 - ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
 - ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```Last Position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
 - ```Object database```: It contains information of all Detected Objects from First Frame to Last Frame(Previous Frame). It contains Maximum 6 Previous Positions of Objects in a sequence, recently detected frame number, estimated Direction Vector, and Object ID. We use this ```Object database``` for Computing ```Score```s.
-
-
 
 
 Built-in Detection Feature
