@@ -41,6 +41,8 @@ For an Object in ```Tracker Output```, compute the ratio of Wrong ```GT-Tracker 
 
 - ```Initial-ID-Keeping Rate``` : 
 
+- ```Majority-ID-Keeping Rate``` :
+
 Built-in Detection Feature
 ============
 [Network Model]
