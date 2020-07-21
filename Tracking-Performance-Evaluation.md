@@ -10,7 +10,7 @@ We have used built-in open-source Object-Detection Feature that has already impl
 
 We have added evaluation feature in this Update. It Measures Detection Accuracy and Tracking Accuracy. Since we use the same built-in Detection Feature in version 01 and version 02, there are no difference in Detection Accuracy. However, for Tracking Accuracy, each version has it own Tracking Algorithm, so that their Tracking Accuracies are different from each other. 
 
-For Measuring Tracking Accuracy, we compare Tracker's output with Ground Truth, apply our new Algorithm for Tracking Accuracy.   
+For Measuring Tracking Accuracy, we compare Tracker's output with Ground Truth, apply our new Algorithm for Measuring Accuracy.   
 
 Keywords
 ========
@@ -21,11 +21,13 @@ Keywords
 
 - ```Tracker Output``` : The Result of Tracker that contains Frame number, Detected Objects and their Object ID, Location and Boundary Box of the Object. It has almost Identical format with ```GT``` 
 
-- ```GT Object ID``` : Frame 단위의 dEtection 에서의 GT ID. In ```GT```, Every object has its own unique object ID and it is  
+- ```GT Object ID``` : In ```GT```, Every object has its own unique object ID and its Location and BBox are changed Frame by Frame. ```GT Object ID``` represent the Object ID in ```GT``` at particular Frame. 
 
-- ```Tracker Object ID``` : Frame 단위의 Detection에서의 Object ID.
+- ```Tracker Object ID``` : In ```Tracker Output```, Every object has its own unique Object ID granted by Tracker. ```Tracker Object ID``` represent the Object Id in ```Tracker Output``` at particular Frame.
 
-- ```IoU``` :
+- ```GT-Tracker Object ID Matching``` : We compare ```Tracker Output``` with ```GT```, find ```GT Object ID```s corresponding ```Tracker Object ID```s Frame by Frame, make a **Chart of ID Matching** that contains information of Frame number, ```Tracker Object ID```, and ```GT Object ID```.
+
+- ```IoU``` : It it widely used Method for Measuring Detection Accuracy, in this update, we used ```IoU``` in ```GT-Tracker Object ID Matching```. We compute ```IoU``` for all Objects in ```Tracker Output``` comparing with ```GT```.
 
 - ```Frame-by-Frame Accuracy``` :
 
