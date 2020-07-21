@@ -35,6 +35,8 @@ Keywords
 
 - ```Tracking-Miss Rate``` : 
 
+- ```Initial-ID-Keeping Rate``` :
+
 Built-in Detection Feature
 ============
 [Network Model]
