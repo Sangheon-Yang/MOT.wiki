@@ -19,11 +19,11 @@ Keywords
 
 - ```GT``` : The Ground Truth of Multiple-Object-Tracking data set. When Measuring Accuracy, the Result of Tracker(Tracker's Output) is compared with ```GT```.
 
-- ```Tracker Output``` :
+- ```Tracker Output``` : The Result of Tracker that contains Frame number, Detected Objects and their Object ID, Location and Boundary Box of the Object. It has almost Identical format with ```GT``` 
 
-- ```GT Object ID``` : In ```GT```, Every object has its own unique object ID and it is  
+- ```GT Object ID``` : Frame 단위의 dEtection 에서의 GT ID. In ```GT```, Every object has its own unique object ID and it is  
 
-- ```Tracker Object ID``` :
+- ```Tracker Object ID``` : Frame 단위의 Detection에서의 Object ID.
 
 - ```IoU``` :
 
