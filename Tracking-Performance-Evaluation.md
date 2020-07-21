@@ -59,3 +59,15 @@ Algorithm for Measuring Detection Accuracy
 
 Algorithm for Measuring Tracking Accuracy
 ======
+Average Frame-by-Frame Accuracy
+-----------
+Average Frames-Interval Accuracy
+-----------
+Average Tracking-Miss Rate
+---------
+Average Initial-ID-Keeping Rate
+----------
+
+
+
+
