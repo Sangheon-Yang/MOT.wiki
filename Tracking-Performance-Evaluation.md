@@ -29,19 +29,26 @@ Keywords
 
 - ```IoU``` : It it widely used Method for Measuring Detection Accuracy, in this update, we used ```IoU``` in ```GT-Tracker Object ID Matching```. We compute ```IoU``` for all Objects in ```Tracker Output``` comparing with ```GT```.
 
+- ```Average Detection Rate``` : 
+
+- ```Average IoU Precision``` : 
+
 - ```Frame-by-Frame Accuracy``` : It represent Tracking Accuracy between Two Continuous Frames.
 
-- ```Frames-Interval Accuracy``` : It represent Tracking Accuracy in interval of Fixed-Number Frames.
+- ```Initial-ID-Keeping Rate``` : 
 
-- ```Tracking-Miss Rate``` : It represent the 
+- ```Majority-ID-Keeping Rate``` :
+
+
+Frames-Interval Accuracy : It represent Tracking Accuracy in interval of Fixed-Number Frames.
+
+Tracking-Miss Rate : It represent the 
 
 an Object in ```Tracker Output```
 
 For an Object in ```Tracker Output```, compute the ratio of Wrong ```GT-Tracker Object ID Matching```
 
-- ```Initial-ID-Keeping Rate``` : 
 
-- ```Majority-ID-Keeping Rate``` :
 
 Built-in Detection Feature
 ============
@@ -58,7 +65,7 @@ Built-in Detection Feature
 
 Algorithm for Measuring Detection Accuracy 
 =======
-Average Frame-by-Frame Accuracy
+Average Detection Rate
 -----------
 Average IoU Precision
 -----------
