@@ -31,9 +31,9 @@ Keywords
 
 - ```Frame-by-Frame Accuracy``` :
 
-- ```Frames-Interval Accuracy``` :
+- ```Frames-Interval Accuracy``` : 
 
-- ```Whole-Frames Accuracy``` : 
+- ```Tracking-Miss Rate``` : 
 
 Built-in Detection Feature
 ============
