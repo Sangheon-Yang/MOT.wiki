@@ -22,23 +22,14 @@ Keywords
 - ```Tracker Object ID``` : In ```Tracker Output```, Every object has its own unique Object ID granted by Tracker. ```Tracker Object ID``` represent the Object Id in ```Tracker Output``` at particular Frame.
 - ```GT-Tracker Object ID Matching``` : We compare ```Tracker Output``` with ```GT```, find ```GT Object ID```s corresponding ```Tracker Object ID```s Frame by Frame, make a **Chart of ID Matching** that contains information of Frame number, ```Tracker Object ID```, and ```GT Object ID```.
 - ```IoU``` : It it widely used Method for Measuring Detection Accuracy, in this update, we used ```IoU``` in ```GT-Tracker Object ID Matching```. We compute ```IoU``` for all Objects in ```Tracker Output``` comparing with ```GT```.
-- ```Average Detection Rate``` : 
-- ```Average IoU Precision``` : 
-- ```Frame-by-Frame Accuracy``` : It represent Tracking Accuracy between Two Continuous Frames.
-- ```Initial-ID-Keeping Rate``` : 
-- ```Majority-ID-Keeping Rate``` :
-- ```Top-to-Bottom-ID-Keeping Accuracy``` : 
 
-
-Frames-Interval Accuracy : It represent Tracking Accuracy in interval of Fixed-Number Frames.
-
-Tracking-Miss Rate : It represent the 
-
-an Object in ```Tracker Output```
-
-For an Object in ```Tracker Output```, compute the ratio of Wrong ```GT-Tracker Object ID Matching```
-
-
+[Evaluation Methods]
+- ```Average Detection Rate```  
+- ```Average IoU Precision```  
+- ```Frame-by-Frame Accuracy```  
+- ```Initial-ID-Keeping Rate```  
+- ```Majority-ID-Keeping Rate``` 
+- ```Top-to-Bottom-ID-Keeping Accuracy```  
 
 Built-in Detection Feature
 ============
