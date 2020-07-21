@@ -56,6 +56,10 @@ Built-in Detection Feature
 
 Algorithm for Measuring Detection Accuracy 
 =======
+Average Frame-by-Frame Accuracy
+-----------
+Average IoU Precision
+-----------
 
 Algorithm for Measuring Tracking Accuracy
 ======
