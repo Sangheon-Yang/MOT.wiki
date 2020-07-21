@@ -1,4 +1,4 @@
-- updated at August.2020.
+- Updated at August.2020.
 
 Detection 
 =====
