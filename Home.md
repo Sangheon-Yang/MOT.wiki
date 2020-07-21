@@ -1,3 +1,8 @@
+
+# Goal
+
+- **Object Detection 기능이 한정적일때에 여러 Tracker Algoritm을 적용하여 Tracking 성능을 향상시키는것.**
+
 # Environmental Setting
 
 - **Anaconda 가상환경**
