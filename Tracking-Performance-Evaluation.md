@@ -49,7 +49,7 @@ Built-in Detection Feature
 Algorithm for GT-Tracker Object ID Matching
 ============
 
-- Compute IoU of ```Tracker Output``` and ```GT```, and Find ID-Matching Pairs.
+- Compute ```IoU``` of ```Tracker Output``` and ```GT```, and Find ID-Matching Pairs.
 
 - Build ```Matching-Table```.
 
