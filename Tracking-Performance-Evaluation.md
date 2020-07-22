@@ -52,6 +52,9 @@ Algorithm for Measuring Detection Accuracy
 =======
 Average Detection Rate
 -----------
+
+$$ Detection rate = sqrt(x)*3 $$
+
 Average IoU Precision
 -----------
 
