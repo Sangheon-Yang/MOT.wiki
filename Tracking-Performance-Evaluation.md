@@ -51,43 +51,76 @@ Algorithm for GT-Tracker Object ID Matching
 
 - Compute ```IoU``` of ```Tracker Output``` and ```GT```, and Find ID-Matching Pairs.
 
+[GIF 그림]
+
 - Build ```Matching-Table```.
 
+[GIF 그림]
 
 
 Algorithm for Measuring Detection Accuracy 
 =======
 Average Detection Rate
 -----------
+Detection Rate 는 개선불가. 성능이 한정된 feature라고 가정.
+전체 Detection 된 Object중 GT와 매칭이 되는 것만 계산.
+
 - **Detection Rate in One Frame**
+
+[GIF 그림 및 수식]
 
 - **Average Detection Rate**
 
+[GIF 그림 및 수식]
+
 Overall Average IoU Precision
 -----------
+IoU 역시 한정된 성능의 Detection Feature의 결과로 계산되기에 성능 개선 불가.
+단순 Detection Precision을 측정하기 위해 계산.
 
 - **Average IoU Precision in One Frame**
 
+[GIF 그림 및 수식]
+
 - **Overall Average IoU Precision**
+
+[GIF 그림 및 수식]
 
 Algorithm for Measuring Tracking Accuracy
 ======
 Average Frame-by-Frame Accuracy
 --------------
-
+프레임단위의 Tracking Accuracy 측정은 평균적으로 얼마나 직전 프레임 혹은 직전 detection 정보를 다음 프레임에서 잘 유지하는지를 측정
+ 
 - **Frame-by-Frame Accuracy**
 
+[GIF 그림 및 수식]
+
 - **Average Frame-by-Frame Accuracy**
+
+[GIF 그림 및 수식]
 
 Average Initial-ID-Keeping Rate
 -----------
 
+특정 Object를 Tracker가 실행되며 처음 부여된 Object ID를 얼마나 오랬동안, 혹은 얼마나 많은 비율로 끝까지 유지하는지를 계산.
+범위 내에서 처음 Id를 얼마나 잘 유지하며 트래킹 하는지 확인 가능.
+
 - **Initial-Id-Keeping Rate**
+
+[GIF 그림 및 수식]
 
 - **Average Initial-ID-Keeping Rate** 
 
+[GIF 그림 및 수식]
+
 Average Majority-ID-Keeping Rate
 ---------
+
+
+특정 Object를 Tracking을 하며 한 Object가 매칭된 GT ID 중 가장 많이 매칭된 ID의 비율.
+범위 내에서 중간에 ID가 바뀌더라도 바뀐 Id로 트래킹이 잘 이뤄지는지 판단 가능.
+
 
 Average Majority-ID-Keeping Rate shows how the Tracker keeps it Tracking on certain Object that 
 
@@ -97,6 +130,9 @@ Average Majority-ID-Keeping Rate shows how the Tracker keeps it Tracking on cert
 
 Average Top-to-Bottom-ID-Keeping Accuracy
 ----------
+
+단순히 범위내에서 첫 dEtection시의 GT ID와 마지막 detection 시의 GT ID가 같은지 다른지만 비교.
+범위 내에서 처음과 끝의 GT ID만 비교하여 범위내에서 트래킹이 잘 이뤄졌는지 어림하여 판단.
 
 We check the Corresponding ```GT Object ID``` of each Object in 
 
