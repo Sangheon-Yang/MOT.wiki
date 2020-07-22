@@ -8,7 +8,7 @@ One is detecting Objects from input data such as pictures or videos, and the oth
 
 We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
 
-We have reformed Object-Tracking Algorithm in this Update, that is, referencing not only One Previous frame's detection but the Last Locations of Detected Objects. It grants unique Object IDs to detected Objects, save the latest Locations of Detected Objects, and match Object IDs to newly detected object in Current Frame.
+We have reformed Object-Tracking Algorithm in this Update, that is, referencing not only One Previous frame's detection but the Last Locations of Detected Objects. It grants unique Object IDs to detected Objects, save the latest Locations of Detected Objects, and match Object IDs to newly detected object in New Frame.
  
 Keywords
 ======= 
@@ -17,7 +17,8 @@ Keywords
 - ```Class``` : Class is for classifying detected Objects. ```coco.names``` is used for Class, and it can classify total 80 classes such as 'person', 'bicycle', 'car', 'motorbike' ... etc. We consider Class of Object when granting Object ID. 
 - ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```. We Calculate Distance between two Objects' MidPoints.
-- ```Object ID Cache``` : It Holds the Latest Locations of Detected Objects, 
+- ```Object ID Cache``` : It Holds the Object IDs and Latest Locations of Detected Objects, the Mid-Point-represented Pixel Coordinate Point.
+- ```Distance Threshold```: Range of Euclidean Distance that limits distance between objects in Matching.
 
 
 Built-in Detection Feature
@@ -38,29 +39,26 @@ Algorithm
 =========
 Brief Explanation of Algorithm for Tracking Multiple Objects
 -------------
-- 1. Use Previous Frame's Detection Output as reference for Matching Object ID. 
-- 2. For all Object detected in New frame(Current frame), find the Object detected in Previous Frame that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
-- 2. 1. When Finding the minimum distance, We consider a Distance Threshold of fixed-value so that we can Match Objects that are Located nearly enough.
+- 1. Use ```Object ID Cache``` as reference for Matching Object ID. 
+- 2. For all Object detected in New frame(Current frame), find the Object in ```Object ID Cache``` that has same class and minimum distance between them, and Grant same Object ID to Object detected in New Frame. This is What we call "Matching".
+- 2. 1. When Finding the minimum distance, We consider a Distance Threshold so that we can Match Objects that are Located nearly enough.
 - 2. 2. When Matching Object IDs, in order to prevent duplicate Object ID Matching, Matched Objects are ignored in minimum distance finding.
-- 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in Previous Frame, Grant a new Object ID. 
-- 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Copy this Output result of Detection to Previous Frame's Detection.
+- 2. 3. If an Object detected in Current Frames does not have any Matching Object detected in ```Object ID Cache```, Grant a new Object ID. 
+- 3. When Matching is Done, add granted Object IDs to Current Frame's Detection, and write the Output result of detection to Source Image, and Update ```Object ID Cache```.
 - 4. repeat  i. -> iii. 
   
 
 Pseudo Code for Matching Object ID
 ------------------
-<img width="1280" alt="01-2" src="https://user-images.githubusercontent.com/65670424/86788287-f707b800-c0a0-11ea-8c19-31f62649d870.png">
-
+[이미지]
 
 Matching Object ID
 ------------------
-![MSV1](https://user-images.githubusercontent.com/65670424/86986609-09800f80-c1cf-11ea-8966-8e93445efc86.gif)
-
+[gif]
 
 Tracking Simulation
 ------------
-![Simulation Version 01](https://user-images.githubusercontent.com/65670424/86986601-0553f200-c1cf-11ea-9c56-d929b4046360.gif)
-
+[gif]
 
 Downside  
 ---------
