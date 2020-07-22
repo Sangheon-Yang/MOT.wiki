@@ -52,24 +52,48 @@ Algorithm for Measuring Detection Accuracy
 =======
 Average Detection Rate
 -----------
+- **Detection Rate in One Frame**
 
-$$
-\sqrt(x)*3
-$$
+- **Average Detection Rate**
 
-Average IoU Precision
+Overall Average IoU Precision
 -----------
+
+- **Average IoU Precision in One Frame**
+
+- **Overall Average IoU Precision**
 
 Algorithm for Measuring Tracking Accuracy
 ======
 Average Frame-by-Frame Accuracy
------------
+--------------
+
+- **Frame-by-Frame Accuracy**
+
+- **Average Frame-by-Frame Accuracy**
+
 Average Initial-ID-Keeping Rate
 -----------
+
+- **Initial-Id-Keeping Rate**
+
+- **Average Initial-ID-Keeping Rate** 
+
 Average Majority-ID-Keeping Rate
 ---------
+
+Average Majority-ID-Keeping Rate shows how the Tracker keeps it Tracking on certain Object that 
+
+- **Majority-ID-Keeping Rate**
+
+- **Average Majority-ID-Keeping Rate**
+
 Average Top-to-Bottom-ID-Keeping Accuracy
 ----------
+
+- **Top-to-Bottom-ID-Keeping Accuracy**
+
+- **Average Top-to-Bottom-ID-Keeping Accuracy**
 
 Result
 ======
