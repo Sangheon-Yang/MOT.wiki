@@ -8,7 +8,7 @@ One is detecting Objects from input data such as pictures or videos, and the oth
 
 We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
 
-We have improved Object-Tracking Algorithm in this Update, that is, referencing not only One Previous frame's detection but the Last Locations of Detected Objects. grant unique Object IDs to detected Objects and match Object IDs to newly detected object in Current Frame.
+We have reformed Object-Tracking Algorithm in this Update, that is, referencing not only One Previous frame's detection but the Last Locations of Detected Objects. It grants unique Object IDs to detected Objects, save the latest Locations of Detected Objects, and match Object IDs to newly detected object in Current Frame.
  
 Keywords
 ======= 
@@ -17,6 +17,7 @@ Keywords
 - ```Class``` : Class is for classifying detected Objects. ```coco.names``` is used for Class, and it can classify total 80 classes such as 'person', 'bicycle', 'car', 'motorbike' ... etc. We consider Class of Object when granting Object ID. 
 - ```Mid-point Representation``` : Since the output of built-in detection feature has ```(X_left, Y_top, X_right, Y_bottom)``` representation, convert it to ```(X_mid, Y_mid, Width, Height)``` representation in order to compute euclidean distance between two locations more easily and accurately.
 - ```Euclidean Distance```: The location of detected object would be represented by pixel coordinate point such as ```(X, Y)```. Euclidean Distance between Two Points ```(x_1, y_1)```, ```(x_2, y_2)``` is ```Sqrt((x_2-x_1)^2 + (y_2-y_1)^2)```. We Calculate Distance between two Objects' MidPoints.
+- ```Object ID Cache``` : It Holds the Latest Locations of Detected Objects, 
 
 
 Built-in Detection Feature
