@@ -55,11 +55,11 @@ Algorithm for Measuring Tracking Accuracy
 ======
 Average Frame-by-Frame Accuracy
 -----------
-Average Frames-Interval Accuracy
------------
-Average Tracking-Miss Rate
----------
 Average Initial-ID-Keeping Rate
+-----------
+Average Majority-ID-Keeping Rate
+---------
+Average Top-to-Bottom-ID-Keeping Accuracy
 ----------
 
 Result
