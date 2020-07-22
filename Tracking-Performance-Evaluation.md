@@ -91,6 +91,7 @@ Algorithm for Measuring Tracking Accuracy
 Average Frame-by-Frame Accuracy
 --------------
 프레임단위의 Tracking Accuracy 측정은 평균적으로 얼마나 직전 프레임 혹은 직전 detection 정보를 다음 프레임에서 잘 유지하는지를 측정
+GT_ID_Cache 사용.
  
 - **Frame-by-Frame Accuracy**
 
