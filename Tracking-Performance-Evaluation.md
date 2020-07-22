@@ -150,4 +150,6 @@ We check the Corresponding ```GT Object ID``` of each Object in
 Result
 ======
 
-[결과 GIF들]
+[버젼 별 결과 GIF들]
+
+[성능 표 첨부]
