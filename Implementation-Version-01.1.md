@@ -60,6 +60,23 @@ Tracking Simulation
 ------------
 [gif]
 
+
+Improvement
+----------
+
+- 1. Since we consider not One Previous Frame's detection but the Latest Locations of detected Objects, We can prevent "Object-Missing" better comparing to Version 01.
+
+Downside
+--------
+
+- 1. In case of "Object-Missing", It is not perfectly avoidable.
+
+- 2. "Miss-Matching".
+
+- 3. Though some Objects detected in earlier Frames are no longer existing in the input data and no longer needed, Object ID Cache contains all of the Latest Locations of Objects detected from First Frame to Previous Frame(Last Frame), so that the Spatial Complexity has been increased.
+
+
+
 Downside  
 ---------
 - 1. If particular object exist but No Detection was made in Previous Frame, The Object ID changes even though it is same Object with some Object that is detected in few frames before. That is, they are considered as totally Different Objects. It has bad effects on Tracking Performance. This is What We call "Object-Missing".  
