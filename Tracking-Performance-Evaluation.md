@@ -117,7 +117,6 @@ Average Initial-ID-Keeping Rate
 Average Majority-ID-Keeping Rate
 ---------
 
-
 특정 Object를 Tracking을 하며 한 Object가 매칭된 GT ID 중 가장 많이 매칭된 ID의 비율.
 범위 내에서 중간에 ID가 바뀌더라도 바뀐 Id로 트래킹이 잘 이뤄지는지 판단 가능.
 
@@ -126,7 +125,11 @@ Average Majority-ID-Keeping Rate shows how the Tracker keeps it Tracking on cert
 
 - **Majority-ID-Keeping Rate**
 
+[GIF 그림 및 수식]
+
 - **Average Majority-ID-Keeping Rate**
+
+[GIF 그림 및 수식]
 
 Average Top-to-Bottom-ID-Keeping Accuracy
 ----------
@@ -136,10 +139,15 @@ Average Top-to-Bottom-ID-Keeping Accuracy
 
 We check the Corresponding ```GT Object ID``` of each Object in 
 
-
 - **Top-to-Bottom-ID-Keeping Accuracy**
+
+[GIF 그림 및 수식]
 
 - **Average Top-to-Bottom-ID-Keeping Accuracy**
 
+[GIF 그림 및 수식]
+
 Result
 ======
+
+[결과 GIF들]
