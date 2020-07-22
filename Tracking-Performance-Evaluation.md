@@ -44,6 +44,10 @@ Built-in Detection Feature
 - location info ```(x_left, y_top, x_right, _y_bottom)``` and Class info is included in Tensor(1, 8) per Object.
 
 
+Algorithm for GT-Tracker Object ID Matching
+============
+
+
 Algorithm for Measuring Detection Accuracy 
 =======
 Average Detection Rate
