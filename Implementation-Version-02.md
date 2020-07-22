@@ -8,7 +8,7 @@ One is detecting Objects from input data such as pictures or videos, and the oth
 
 We have used built-in open-source Object-Detection Feature that has already implemented by [ayooshkathuria](https://github.com/ayooshkathuria/pytorch-yolo-v3) as a Skeleton Code, and added Tracking Feature to it.
 
-We have improved Object-Tracking Algorithm in this Update. It was referencing only One Previous frame's detection and granted Object IDs and Matched object in the first Update, Now it is referencing maximum 6 previous Positions of an objects and estimate direction and desired Location using maximum 6 previous Positions.  
+We have improved Object-Tracking Algorithm in this Update. Now it is referencing maximum 6 previous Positions of an objects and estimate direction and desired Location using maximum 6 previous Positions.  
 
 Keywords
 ========
