@@ -20,7 +20,7 @@ Keywords
 - ```Tracker Output``` : The Result of Tracker that contains Frame number, Detected Objects and their Object ID, Location and Boundary Box of the Object. It has almost Identical format with ```GT``` 
 - ```GT Object ID``` : In ```GT```, Every object has its own unique object ID and its Location and BBox are changed Frame by Frame. ```GT Object ID``` represent the Object ID in ```GT``` at particular Frame. 
 - ```Tracker Object ID``` : In ```Tracker Output```, Every object has its own unique Object ID granted by Tracker. ```Tracker Object ID``` represent the Object Id in ```Tracker Output``` at particular Frame.
-- ```GT-Tracker Object ID Matching``` : We compare ```Tracker Output``` with ```GT```, find ```GT Object ID```s corresponding ```Tracker Object ID```s Frame by Frame, make a **Matching-Table** that contains information of Frame number, ```Tracker Object ID```, and ```GT Object ID```.
+- ```GT-Tracker Object ID Matching``` : We compare ```Tracker Output``` with ```GT```, find ```GT Object ID```s corresponding ```Tracker Object ID```s Frame by Frame, make a ```Matching-Table``` that contains information of Frame number, ```Tracker Object ID```, and ```GT Object ID```.
 - ```IoU``` : It it widely used Method for Measuring Detection Accuracy, in this update, we used ```IoU``` in ```GT-Tracker Object ID Matching```. We compute ```IoU``` for all Objects in ```Tracker Output``` comparing with ```GT```.
 - ```Matching-Table``` : The Result of ```GT-Tracker Object ID Matching```. It contains information of Frame number, ```Tracker Object ID```, and Corresponding ```GT Object ID```.
 
@@ -48,6 +48,11 @@ Built-in Detection Feature
 
 Algorithm for GT-Tracker Object ID Matching
 ============
+
+- Compute IoU of ```Tracker Output``` and ```GT```, and Find ID-Matching Pairs.
+
+- Build ```Matching-Table```.
+
 
 
 Algorithm for Measuring Detection Accuracy 
