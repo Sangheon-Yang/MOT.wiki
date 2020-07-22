@@ -18,7 +18,7 @@ Keywords
 - ```Distance Threshold```: Range of Euclidean Distance that limits distance between objects in Matching.
 - ```Direction Vector```: Direction vector calculated by referencing maximum 6 Previous Positions of an object. 
 - ```Desired Position```: Estimated Position of an object which is calculated by using ```Euclidean Distance``` and ```Direction Vector```.
-- ```Last Position```: Most Recent Position of and Object. It is used for starting point when calculating ```Desired Position```.
+- ```Last Position```: Most Recent Position of and Object. It is used as starting point when calculating ```Desired Position```.
 - ```Score```: Standard measurement that distinguishes optimal solution for Object ID Matching. The ```score``` is computed by using ```Euclidean Distance``` between ```Currently detected position``` and ```Last Position```, and Euclidean Distance between ```Currently detected Position``` and ```Desired Position```. 
 - ```Object database```: It contains information of all Detected Objects from First Frame to Last Frame(Previous Frame). It contains Maximum 6 Previous Positions of Objects in a sequence, recently detected frame number, estimated Direction Vector, and Object ID. We use this ```Object database``` for Computing ```Score```s.
 
