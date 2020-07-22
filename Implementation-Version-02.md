@@ -86,9 +86,9 @@ Simulation with Specific Positions and Status of Database
 Improvement
 ----------
 
-- 1. Since we consider not only One Previous Frame's detection but also maximum 5 more Frame's detection, We can prevent "Object-Missing" much better comparing to Version 01.
+- 1. Since we consider not only One Previous Frame's detection but also maximum 5 more Frame's detection, We can prevent "Object-Missing" much better comparing to Version 01 and it performs even better than Version 01.1.
 
-- 2. Since we consider not only the Distance but also Direction, We can avoid "Miss-matching" much better than Version 01.
+- 2. Since we consider not only the Distance but also Direction, We can avoid "Miss-matching" much better than Version 01 and Version 01.1.
 
 Downside
 --------
