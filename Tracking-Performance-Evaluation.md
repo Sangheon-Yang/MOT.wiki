@@ -28,10 +28,15 @@ Keywords
 [Evaluation Methods]
 - ```Average Detection Rate```  
 - ```Average IoU Precision```  
+
+- ```Average Detection by Frames / Total number of Object ID```
+
 - ```Frame-by-Frame Accuracy```  
 - ```Initial-ID-Keeping Rate```  
 - ```Majority-ID-Keeping Rate``` 
 - ```Top-to-Bottom-ID-Keeping Accuracy```  
+
+
 
 Built-in Detection Feature
 ============
