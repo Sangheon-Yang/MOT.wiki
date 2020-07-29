@@ -56,11 +56,14 @@ Algorithm for GT-Tracker Object ID Matching
 
 - Compute ```IoU``` of ```Tracker Output``` and ```GT```, and Find ID-Matching Pairs.
 
-[GIF 그림]
+![01 GT-Tracker Result Matching](https://user-images.githubusercontent.com/65670424/88815653-8adb2880-d1f6-11ea-95e2-ff72366206a5.gif)
 
 - Build ```Matching-Table```.
 
-[GIF 그림]
+![02 building MAtching Table](https://user-images.githubusercontent.com/65670424/88815669-8e6eaf80-d1f6-11ea-8c71-6f974eb17cc8.gif)
+
+![03 MAtching table explanation](https://user-images.githubusercontent.com/65670424/88815691-94649080-d1f6-11ea-8130-f28bc3606012.gif)
+
 
 
 Algorithm for Measuring Detection Accuracy 
@@ -72,11 +75,11 @@ Detection Rate 는 개선불가. 성능이 한정된 feature라고 가정.
 
 - **Detection Rate in One Frame**
 
-[GIF 그림 및 수식]
+![04 Detection Rate](https://user-images.githubusercontent.com/65670424/88815744-a34b4300-d1f6-11ea-9ecd-e13950d6e6e2.gif)
 
 - **Average Detection Rate**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="05 Average Detection Rate" src="https://user-images.githubusercontent.com/65670424/88815729-9d556200-d1f6-11ea-8605-57ea771c691a.png">
 
 Overall Average IoU Precision
 -----------
@@ -85,11 +88,12 @@ IoU 역시 한정된 성능의 Detection Feature의 결과로 계산되기에 �
 
 - **Average IoU Precision in One Frame**
 
-[GIF 그림 및 수식]
+![06 Average IoU](https://user-images.githubusercontent.com/65670424/88815763-ab0ae780-d1f6-11ea-980f-f9fff9c96190.gif)
 
 - **Overall Average IoU Precision**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="07 Overall Average IoU" src="https://user-images.githubusercontent.com/65670424/88815780-afcf9b80-d1f6-11ea-8a66-dd04987c63a2.png">
+
 
 Algorithm for Measuring Tracking Accuracy
 ======
@@ -107,11 +111,18 @@ GT_ID_Cache 사용.
  
 - **Frame-by-Frame Accuracy**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="08 1 Frame-by-Frame" src="https://user-images.githubusercontent.com/65670424/88815823-be1db780-d1f6-11ea-8852-4d0298049b0c.png">
 
 - **Average Frame-by-Frame Accuracy**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="08 2 Average Frame-by-Frame" src="https://user-images.githubusercontent.com/65670424/88815809-b9590380-d1f6-11ea-8aec-2653963ac06f.png">
+
+- simul
+
+![08 3 Method Frame-by-Frame](https://user-images.githubusercontent.com/65670424/88815866-c70e8900-d1f6-11ea-8eb9-813e25c232bd.gif)
+
+![08 4 simulation Frame-by-Frame](https://user-images.githubusercontent.com/65670424/88815880-cbd33d00-d1f6-11ea-9154-372fb35d7130.gif)
+
 
 Average Initial-ID-Keeping Rate
 -----------
@@ -121,11 +132,15 @@ Average Initial-ID-Keeping Rate
 
 - **Initial-Id-Keeping Rate**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="09 1 Initial-ID-Kepping" src="https://user-images.githubusercontent.com/65670424/88816473-692e7100-d1f7-11ea-8748-4601401e11cb.png">
+
+<img width="1280" alt="09 2 Initial-ID-Keeping" src="https://user-images.githubusercontent.com/65670424/88816494-6df32500-d1f7-11ea-9a03-3141ee57a628.png">
+
 
 - **Average Initial-ID-Keeping Rate** 
 
-[GIF 그림 및 수식]
+![09 3 Initial-ID-Keeping Rate](https://user-images.githubusercontent.com/65670424/88815909-d1308780-d1f6-11ea-87b1-0eb6088b91aa.gif)
+
 
 Average Majority-ID-Keeping Rate
 ---------
@@ -138,11 +153,18 @@ Average Majority-ID-Keeping Rate shows how the Tracker keeps it Tracking on cert
 
 - **Majority-ID-Keeping Rate**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="10 1 Majority-ID-keeping" src="https://user-images.githubusercontent.com/65670424/88816524-75b2c980-d1f7-11ea-91dc-cfcb1e55abca.png">
+
 
 - **Average Majority-ID-Keeping Rate**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="10 2 Majority-ID-keeping" src="https://user-images.githubusercontent.com/65670424/88816545-7b101400-d1f7-11ea-96e9-a0a23161e6e1.png">
+
+
+- simul
+
+![10 3 Majority-ID-keeping](https://user-images.githubusercontent.com/65670424/88815935-d5f53b80-d1f6-11ea-876a-4e920e3e8470.gif)
+
 
 Average Top-to-Bottom-ID-Keeping Accuracy
 ----------
@@ -154,11 +176,14 @@ We check the Corresponding ```GT Object ID``` of each Object in
 
 - **Top-to-Bottom-ID-Keeping Accuracy**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="11 1 top-to-bottom" src="https://user-images.githubusercontent.com/65670424/88816588-83684f00-d1f7-11ea-999d-39ec6bb74a04.png">
 
 - **Average Top-to-Bottom-ID-Keeping Accuracy**
 
-[GIF 그림 및 수식]
+<img width="1280" alt="11 2 top-to-bottom" src="https://user-images.githubusercontent.com/65670424/88816601-85caa900-d1f7-11ea-9d08-4ab4d1ad2fe4.png">
+
+
+![11 3 top-to-bottom](https://user-images.githubusercontent.com/65670424/88815951-dab9ef80-d1f6-11ea-83f0-749ef410f075.gif)
 
 Result
 ======
