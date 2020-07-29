@@ -93,6 +93,13 @@ IoU 역시 한정된 성능의 Detection Feature의 결과로 계산되기에 �
 
 Algorithm for Measuring Tracking Accuracy
 ======
+
+
+Missed-Object-ID-Granting-Error
+---------------
+
+
+
 Average Frame-by-Frame Accuracy
 --------------
 프레임단위의 Tracking Accuracy 측정은 평균적으로 얼마나 직전 프레임 혹은 직전 detection 정보를 다음 프레임에서 잘 유지하는지를 측정
