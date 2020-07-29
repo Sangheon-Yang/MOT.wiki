@@ -15,5 +15,6 @@
 # Updates 
 
 - [**Version_01**](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-01)
+- [**Version_01.1**](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-01.1)
 - [**Version_02**](https://github.com/Sangheon-Yang/MOT/wiki/Implementation-Version-02)
 - [**Tracking_Performance_Evaluation**](https://github.com/Sangheon-Yang/MOT/wiki/Tracking-Performance-Evaluation)
