@@ -1,6 +1,7 @@
 
 # Goal
 **Object Detection Feature의 기능이 한정적인 상황에서**
+
 **여러종류의 Tracker Algoritm을 적용하여 Multiple-Object-Tracking 기능구현 및 성능 향상.**
 
 # Environmental Setting
