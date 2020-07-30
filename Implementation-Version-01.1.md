@@ -96,25 +96,13 @@ Result
 
 GIF Sample
 ----
-- data: MOT17-03-DPM 0000001.jpg ~ 000100.jpg
-
+- data: MOT17-04-DPM 0000001.jpg ~ 000100.jpg
 
 **Ground Truth**
-
-![GT](https://user-images.githubusercontent.com/16132822/87034399-bdf75100-c222-11ea-9842-37280310f51a.gif)
+![gt](https://user-images.githubusercontent.com/16132822/88922545-3645b500-d2ab-11ea-8c93-09e9081a7ebe.gif)
 
 **Tracker Version 01**  
-
-![1번](https://user-images.githubusercontent.com/16132822/87040808-3adaf880-c22c-11ea-89fa-640eb66e9e78.gif)
-
-**Tracker Version 01 + Ground Truth**
-
-![GT+1번](https://user-images.githubusercontent.com/16132822/87047058-ec7e2780-c234-11ea-96e2-82bdf1bc248c.gif)
+![v1](https://user-images.githubusercontent.com/16132822/88922519-2e861080-d2ab-11ea-9180-d26b124b5e6d.gif)
 
 **Tracker Version 01.1**
-
-[gif]
-
-**Tracker Version 01.1 + Ground Truth**
-
-[gif]
+![v1 1](https://user-images.githubusercontent.com/16132822/88922530-31810100-d2ab-11ea-9a6c-0d7f28a67e4f.gif)
