@@ -101,8 +101,11 @@ Algorithm for Measuring Tracking Accuracy
 
 Missed-Object-ID-Granting-Error
 ---------------
+생성된 Object ID 갯수 비교 
+<img width="1280" alt="12 Missed-object-id-error" src="https://user-images.githubusercontent.com/65670424/88915323-098ba080-d29f-11ea-960b-35112914f7df.png">
 
-
+simul
+![Missed-Object-ID-Error](https://user-images.githubusercontent.com/65670424/88915332-0c869100-d29f-11ea-8cee-11e29275a2d5.gif)
 
 Average Frame-by-Frame Accuracy
 --------------
