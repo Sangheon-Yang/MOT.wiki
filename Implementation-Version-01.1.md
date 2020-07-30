@@ -98,7 +98,7 @@ GIF Sample
 ----
 - data: MOT17-04-DPM 0000001.jpg ~ 000100.jpg
 
-**Ground Truth**
+**Ground Truth** 
 ![gt](https://user-images.githubusercontent.com/16132822/88922545-3645b500-d2ab-11ea-8c93-09e9081a7ebe.gif)
 
 **Tracker Version 01**  
