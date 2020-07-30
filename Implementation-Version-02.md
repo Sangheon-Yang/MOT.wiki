@@ -109,21 +109,18 @@ GIF Sample
 - data: MOT17-03-DPM 0000001.jpg ~ 000100.jpg
 
 
-**Ground Truth**
+GIF Sample
+----
+- data: MOT17-04-DPM 0000001.jpg ~ 000100.jpg
 
-![GT](https://user-images.githubusercontent.com/16132822/87034399-bdf75100-c222-11ea-9842-37280310f51a.gif)
+**Ground Truth**  
+![gt](https://user-images.githubusercontent.com/16132822/88922545-3645b500-d2ab-11ea-8c93-09e9081a7ebe.gif)
 
 **Tracker Version 01**  
+![v1](https://user-images.githubusercontent.com/16132822/88922519-2e861080-d2ab-11ea-9180-d26b124b5e6d.gif)
 
-![1번](https://user-images.githubusercontent.com/16132822/87040808-3adaf880-c22c-11ea-89fa-640eb66e9e78.gif)
+**Tracker Version 01.1**
+![v1 1](https://user-images.githubusercontent.com/16132822/88922530-31810100-d2ab-11ea-9a6c-0d7f28a67e4f.gif)
 
-**Tracker Version 02**
-
-![2번](https://user-images.githubusercontent.com/16132822/87042917-44199480-c22f-11ea-8d1c-32d8d7e5ba4b.gif)
-
-**Tracker Version 01 + Ground Truth**
-
-![GT+1번](https://user-images.githubusercontent.com/16132822/87047058-ec7e2780-c234-11ea-96e2-82bdf1bc248c.gif)
-
-**Tracker Version 02 + Ground Truth**
-![GT+2번](https://user-images.githubusercontent.com/16132822/87058395-ff97f400-c242-11ea-9c92-b53c5f1cae8a.gif)
+**Tracker Version 02** 
+![v2](https://user-images.githubusercontent.com/16132822/88922537-33e35b00-d2ab-11ea-9001-5b3e621e7c35.gif)
