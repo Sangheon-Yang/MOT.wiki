@@ -11,8 +11,9 @@
 - **openCV 4.2.0**
 
 # Updates 
-- [**Version_01**]()
-- [**Version_01.1 & 01.2**]()
-- [**Version_02 & 02.1**]()
-- [**Tracking_Performance_Evaluation**]()
-- [**Result Analysis**]()
+- [**01. Overall Abstract & Implementation Summary (Object Detection)**](https://github.com/Sangheon-Yang/MOT/wiki/01.-Overall-Abstract-&-Implementation-Summary-(Object-Detection))
+- [**02. Details in Version 01**](https://github.com/Sangheon-Yang/MOT/wiki/02.-Details-in-Version-01)
+- [**03. Details in Version 01.1 & 01.2**](https://github.com/Sangheon-Yang/MOT/wiki/03.-Details-in-Version-01.1-&-01.2)
+- [**04. Details in Version 02 & 02.1**](https://github.com/Sangheon-Yang/MOT/wiki/04.-Details-in-Version-02-&-02.1)
+- [**05. Tracking Performance Evaluation**](https://github.com/Sangheon-Yang/MOT/wiki/05.-Tracking-Performance-Evaluation)
+- [**06. Result Analysis**](https://github.com/Sangheon-Yang/MOT/wiki/06.-Result-Analysis)
