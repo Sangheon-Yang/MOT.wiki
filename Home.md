@@ -1,7 +1,7 @@
 
 # Goal
 
-**Implementing Multiple-Object-Tracker by applying (OUR OWN) various Tracking-Algorithms(It is considered that the Performance of Object Detection is Very Limited), and make it perform well.
+**Implementing Multiple-Object-Tracker by applying (OUR OWN) various Tracking-Algorithms(It is considered that the Performance of Object Detection is Very Limited), and make it perform well.**
 
 **Object Detection Feature의 기능이 한정적인 상황에서 여러종류의 Tracking Algoritm을 적용하여 Multiple-Object-Tracking 기능 구현 및 성능 향상.**
 
