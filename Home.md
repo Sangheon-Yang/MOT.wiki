@@ -15,7 +15,7 @@
 - **openCV 4.2.0**
 - **GPU Programming is NOT used, all the works are done in CPU-ONLY Environment.**
 
-# Updates 
+# Details  
 - [**01. Overall Abstract & Implementation Summary (Object Detection)**](https://github.com/Sangheon-Yang/MOT/wiki/01.-Overall-Abstract-&-Implementation-Summary-(Object-Detection))
 - [**02. Details in Version 01**](https://github.com/Sangheon-Yang/MOT/wiki/02.-Details-in-Version-01)
 - [**03. Details in Version 01.1 & 01.2**](https://github.com/Sangheon-Yang/MOT/wiki/03.-Details-in-Version-01.1-&-01.2)
